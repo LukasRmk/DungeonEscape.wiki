@@ -1,5 +1,5 @@
 ## What is DungeonEscape?
-It is a **in development** 2D-overhead game. A simple game, where you have to escape the dungeon, pretty self explanatory title.
+It is a **in development** 2D-overhead game. A simple game, where you have to escape the dungeon, pretty self explanatory title. [Download](https://lukasrimk.itch.io/dungeonescape)
 ## How to control the game?
 The controls of the game are simple:
 * Use **W A S D** to **move**.
